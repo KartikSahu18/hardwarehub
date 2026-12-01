@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Specifications | HardwareHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">H</span>
+            Hardware<span>Hub</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="components.html">Components</a>
+            <a href="specifications.html" class="active">Specifications</a>
+            <a href="diagrams.html">Diagrams</a>
+            <a href="quiz.html">Quiz</a>
+        </nav>
+
+        <a href="components.html" class="nav-btn">Explore Hardware ↗</a>
+    </header>
+
+
+    <!-- HERO -->
+    <section class="spec-hero">
+        <span class="small-heading">TECHNICAL KNOWLEDGE CENTER</span>
+
+        <h1>Hardware <span>Specifications</span></h1>
+
+        <p>
+            Understand the technical features, performance,
+            capacity and specifications of computer hardware.
+        </p>
+
+        <div class="spec-hero-stats">
+            <div>
+                <h3>04</h3>
+                <span>Main Categories</span>
+            </div>
+
+            <div>
+                <h3>12+</h3>
+                <span>Technical Features</span>
+            </div>
+
+            <div>
+                <h3>01</h3>
+                <span>Comparison Table</span>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- SPECIFICATION CARDS -->
+    <section class="spec-section">
+
+        <div class="spec-section-heading">
+            <span class="small-heading">EXPLORE TECHNICAL DETAILS</span>
+            <h2>Component Specifications</h2>
+            <p>Select a category to explore its technical details.</p>
+        </div>
+
+        <div class="spec-filter">
+            <button class="spec-tab active" data-spec="all">All</button>
+            <button class="spec-tab" data-spec="cpu">CPU</button>
+            <button class="spec-tab" data-spec="ram">RAM</button>
+            <button class="spec-tab" data-spec="gpu">GPU</button>
+            <button class="spec-tab" data-spec="storage">Storage</button>
+        </div>
+
+
+        <div class="spec-grid">
+
+            <!-- CPU -->
+            <article class="spec-card" data-type="cpu">
+                <div class="spec-card-top">
+                    <div class="spec-icon">▦</div>
+                    <span class="spec-label">PROCESSING</span>
+                </div>
+
+                <h3>Processor (CPU)</h3>
+                <p>The CPU executes instructions and performs calculations.</p>
+
+                <div class="spec-detail">
+                    <span>Clock Speed</span>
+                    <strong>GHz</strong>
+                </div>
+
+                <div class="spec-detail">
+                    <span>Core Count</span>
+                    <strong>Multiple Cores</strong>
+                </div>
+
+                <div class="spec-detail">
+                    <span>Cache Memory</span>
+                    <strong>MB</strong>
+                </div>
+
+                <div class="spec-detail">
+                    <span>Architecture</span>
+                    <strong>64-bit</strong>
+                </div>
+            </article>
+
+
+            <!-- RAM -->
+            <article class="spec-card" data-type="ram">
+                <div class="spec-card-top">
+                    <div class="spec-icon">▤</div>
+                    <span class="spec-label">MEMORY</span>
+                </div>
+
+                <h3>RAM</h3>
+                <p>RAM temporarily stores active programs and data.</p>
+
+                <div class="spec-detail">
+                    <span>Capacity</span>
+                    <strong>GB</strong>
+                </div>
+
+                <div class="spec-detail">
+                    <span>Memory Type</span>
+                    <strong>DDR4 / DDR5</strong>
+                </div>
+
+                <div class="spec-detail">
+                    <span>Speed</span>
+                    <strong>MT/s</strong>
+                </div>
+
+                <div class="spec-detail">
+                    <span>Nature</span>
+                    <strong>Volatile</strong>
+                </div>
+            </article>
+
+
+            <!-- GPU -->
+            <article class="spec-card" data-type="gpu">
+                <div class="spec-card-top">
+                    <div class="spec-icon">◈</div>
+                    <span class="spec-label">GRAPHICS</span>
+                </div>
+
+                <h3>Graphics Card (GPU)</h3>
+                <p>GPU processes graphics, images and visual effects.</p>
+
+                <div class="spec-detail">
+                    <span>VRAM</span>
+                    <strong>GB</strong>
+                </div>
+
+                <div class="spec-detail">
+                    <span>Memory Type</span>
+                    <strong>GDDR</strong>
+                </div>
+
+                <div class="spec-detail">
+                    <span>Clock Speed</span>
+                    <strong>MHz</strong>
+                </div>
+
+                <div class="spec-detail">
+                    <span>Interface</span>
+                    <strong>PCIe</strong>
+                </div>
+            </article>
+
+
+            <!-- STORAGE -->
+            <article class="spec-card" data-type="storage">
+                <div class="spec-card-top">
+                    <div class="spec-icon">▧</div>
+                    <span class="spec-label">STORAGE</span>
+                </div>
+
+                <h3>Storage Devices</h3>
+                <p>Storage devices keep files, applications and data.</p>
+
+                <div class="spec-detail">
+                    <span>Capacity</span>
+                    <strong>GB / TB</strong>
+                </div>
+
+                <div class="spec-detail">
+                    <span>SSD Type</span>
+                    <strong>SATA / NVMe</strong>
+                </div>
+
+                <div class="spec-detail">
+                    <span>HDD Speed</span>
+                    <strong>RPM</strong>
+                </div>
+
+                <div class="spec-detail">
+                    <span>Data Retention</span>
+                    <strong>Non-volatile</strong>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- COMPARISON TABLE -->
+    <section class="comparison-section">
+
+        <div class="spec-section-heading">
+            <span class="small-heading">HARDWARE COMPARISON</span>
+            <h2>SSD vs HDD</h2>
+            <p>Understand the differences between two storage technologies.</p>
+        </div>
+
+        <div class="comparison-table-wrapper">
+            <table class="comparison-table">
+
+                <thead>
+                    <tr>
+                        <th>Feature</th>
+                        <th>SSD</th>
+                        <th>HDD</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Technology</td>
+                        <td>Flash Memory</td>
+                        <td>Magnetic Disks</td>
+                    </tr>
+
+                    <tr>
+                        <td>Speed</td>
+                        <td>Generally Faster</td>
+                        <td>Generally Slower</td>
+                    </tr>
+
+                    <tr>
+                        <td>Moving Parts</td>
+                        <td>No</td>
+                        <td>Yes</td>
+                    </tr>
+
+                    <tr>
+                        <td>Noise</td>
+                        <td>Silent</td>
+                        <td>Can Produce Noise</td>
+                    </tr>
+
+                    <tr>
+                        <td>Power Usage</td>
+                        <td>Generally Lower</td>
+                        <td>Generally Higher</td>
+                    </tr>
+
+                    <tr>
+                        <td>Durability</td>
+                        <td>Better Shock Resistance</td>
+                        <td>More Sensitive to Shocks</td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </div>
+    </section>
+
+
+    <!-- IMPORTANT TERMS -->
+    <section class="terms-section">
+
+        <div class="spec-section-heading">
+            <span class="small-heading">QUICK KNOWLEDGE</span>
+            <h2>Important Technical Terms</h2>
+        </div>
+
+        <div class="terms-grid">
+
+            <div class="term-card">
+                <h3>GHz</h3>
+                <p>Gigahertz is a unit of frequency used to describe clock speed.</p>
+            </div>
+
+            <div class="term-card">
+                <h3>GB</h3>
+                <p>Gigabyte is a unit used to measure digital data capacity.</p>
+            </div>
+
+            <div class="term-card">
+                <h3>RPM</h3>
+                <p>Revolutions Per Minute measures how fast an HDD disk rotates.</p>
+            </div>
+
+            <div class="term-card">
+                <h3>PCIe</h3>
+                <p>Peripheral Component Interconnect Express connects high-speed hardware.</p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CTA -->
+    <section class="spec-cta">
+        <span class="small-heading">TEST YOUR UNDERSTANDING</span>
+        <h2>How Much Have You Learned?</h2>
+        <p>Take a quick hardware knowledge quiz.</p>
+        <a href="quiz.html" class="primary-btn">Take Knowledge Quiz →</a>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">H</span>
+            Hardware<span>Hub</span>
+        </a>
+
+        <p>Learn. Explore. Understand Technology.</p>
+
+        <p class="copyright">
+            © 2026 HardwareHub. All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hardware Components | HardwareHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">H</span>
+            Hardware<span>Hub</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="components.html" class="active">Components</a>
+            <a href="specifications.html">Specifications</a>
+            <a href="diagrams.html">Diagrams</a>
+            <a href="quiz.html">Quiz</a>
+        </nav>
+
+        <a href="quiz.html" class="nav-btn">Test Your Knowledge ↗</a>
+    </header>
+
+
+    <!-- PAGE HERO -->
+    <section class="components-hero">
+        <span class="small-heading">EXPLORE COMPUTER HARDWARE</span>
+        <h1>Discover The <span>Hardware</span></h1>
+        <p>
+            Explore the essential components that make a computer work.
+            Learn their functions, features and importance.
+        </p>
+
+        <div class="component-search">
+            <span>⌕</span>
+            <input
+                type="text"
+                id="componentSearch"
+                placeholder="Search CPU, RAM, GPU, SSD..."
+            >
+        </div>
+    </section>
+
+
+    <!-- COMPONENT CATALOG -->
+    <section class="catalog-section">
+
+        <div class="catalog-heading">
+            <div>
+                <span class="small-heading">HARDWARE LIBRARY</span>
+                <h2>Computer Components</h2>
+                <p>Choose a category to explore different components.</p>
+            </div>
+
+            <span class="component-count" id="componentCount">
+                8 Components
+            </span>
+        </div>
+
+
+        <!-- FILTER BUTTONS -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All Components</button>
+            <button class="filter-btn" data-filter="processing">Processing</button>
+            <button class="filter-btn" data-filter="memory">Memory</button>
+            <button class="filter-btn" data-filter="storage">Storage</button>
+            <button class="filter-btn" data-filter="power">Power</button>
+        </div>
+
+
+        <!-- HARDWARE CARDS -->
+        <div class="hardware-grid" id="hardwareGrid">
+
+            <!-- CPU -->
+            <article class="hardware-card" data-category="processing" data-name="cpu processor">
+                <div class="hardware-image">
+                    <img src="https://images.unsplash.com/photo-1555617981-dac3880eac6e?w=700" alt="Computer processor CPU">
+                    <span class="hardware-category">Processing</span>
+                </div>
+                <div class="hardware-info">
+                    <span class="component-number">01 / PROCESSING UNIT</span>
+                    <h3>Processor (CPU)</h3>
+                    <p>The Central Processing Unit is the brain of a computer. It executes instructions and performs calculations.</p>
+                    <div class="hardware-specs">
+                        <span>Clock Speed</span>
+                        <span>GHz</span>
+                    </div>
+                    <a href="specifications.html" class="hardware-link">Explore Specifications →</a>
+                </div>
+            </article>
+
+
+            <!-- RAM -->
+            <article class="hardware-card" data-category="memory" data-name="ram memory">
+                <div class="hardware-image">
+                    <img src="https://images.unsplash.com/photo-1562976540-1502c2145186?w=700" alt="Computer RAM memory">
+                    <span class="hardware-category">Memory</span>
+                </div>
+                <div class="hardware-info">
+                    <span class="component-number">02 / MEMORY UNIT</span>
+                    <h3>RAM</h3>
+                    <p>Random Access Memory temporarily stores data and instructions currently being used by the computer.</p>
+                    <div class="hardware-specs">
+                        <span>Capacity</span>
+                        <span>GB</span>
+                    </div>
+                    <a href="specifications.html" class="hardware-link">Explore Specifications →</a>
+                </div>
+            </article>
+
+
+            <!-- MOTHERBOARD -->
+            <article class="hardware-card" data-category="processing" data-name="motherboard mainboard">
+                <div class="hardware-image">
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=700" alt="Electronic motherboard circuit board">
+                    <span class="hardware-category">Processing</span>
+                </div>
+                <div class="hardware-info">
+                    <span class="component-number">03 / MAIN CIRCUIT BOARD</span>
+                    <h3>Motherboard</h3>
+                    <p>The main circuit board that connects the CPU, RAM, storage and other computer components.</p>
+                    <div class="hardware-specs">
+                        <span>Form Factor</span>
+                        <span>ATX / mATX</span>
+                    </div>
+                    <a href="diagrams.html" class="hardware-link">Explore Diagram →</a>
+                </div>
+            </article>
+
+
+            <!-- GPU -->
+            <article class="hardware-card" data-category="processing" data-name="gpu graphics card">
+                <div class="hardware-image">
+                    <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?w=700" alt="Graphics card GPU">
+                    <span class="hardware-category">Processing</span>
+                </div>
+                <div class="hardware-info">
+                    <span class="component-number">04 / GRAPHICS UNIT</span>
+                    <h3>Graphics Card (GPU)</h3>
+                    <p>The Graphics Processing Unit processes images, videos and 3D graphics for display.</p>
+                    <div class="hardware-specs">
+                        <span>VRAM</span>
+                        <span>GB</span>
+                    </div>
+                    <a href="specifications.html" class="hardware-link">Explore Specifications →</a>
+                </div>
+            </article>
+
+
+            <!-- SSD -->
+            <article class="hardware-card" data-category="storage" data-name="ssd solid state drive">
+                <div class="hardware-image">
+                    <img src="https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?w=700" alt="Solid state drive SSD">
+                    <span class="hardware-category">Storage</span>
+                </div>
+                <div class="hardware-info">
+                    <span class="component-number">05 / STORAGE UNIT</span>
+                    <h3>SSD</h3>
+                    <p>A Solid State Drive stores files, applications and operating systems using flash memory.</p>
+                    <div class="hardware-specs">
+                        <span>Storage</span>
+                        <span>GB / TB</span>
+                    </div>
+                    <a href="specifications.html" class="hardware-link">Explore Specifications →</a>
+                </div>
+            </article>
+
+
+            <!-- HDD -->
+            <article class="hardware-card" data-category="storage" data-name="hdd hard disk drive">
+                <div class="hardware-image">
+                    <img src="https://images.unsplash.com/photo-1531492746076-161ca9bcad58?w=700" alt="Computer hard disk drive">
+                    <span class="hardware-category">Storage</span>
+                </div>
+                <div class="hardware-info">
+                    <span class="component-number">06 / STORAGE UNIT</span>
+                    <h3>Hard Disk (HDD)</h3>
+                    <p>A Hard Disk Drive uses magnetic disks to store large amounts of digital information.</p>
+                    <div class="hardware-specs">
+                        <span>Capacity</span>
+                        <span>TB</span>
+                    </div>
+                    <a href="specifications.html" class="hardware-link">Explore Specifications →</a>
+                </div>
+            </article>
+
+
+            <!-- PSU -->
+            <article class="hardware-card" data-category="power" data-name="psu power supply">
+                <div class="hardware-image">
+                    <img src="https://images.unsplash.com/photo-1587202372634-32705e3bf49c?w=700" alt="Computer power supply hardware">
+                    <span class="hardware-category">Power</span>
+                </div>
+                <div class="hardware-info">
+                    <span class="component-number">07 / POWER UNIT</span>
+                    <h3>Power Supply (PSU)</h3>
+                    <p>The Power Supply Unit converts electricity into suitable power for computer components.</p>
+                    <div class="hardware-specs">
+                        <span>Power Rating</span>
+                        <span>Watts</span>
+                    </div>
+                    <a href="specifications.html" class="hardware-link">Explore Specifications →</a>
+                </div>
+            </article>
+
+
+            <!-- COOLING -->
+            <article class="hardware-card" data-category="power" data-name="cooling fan cooler">
+                <div class="hardware-image">
+                    <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=700" alt="Computer cooling fan">
+                    <span class="hardware-category">Power & Cooling</span>
+                </div>
+                <div class="hardware-info">
+                    <span class="component-number">08 / COOLING UNIT</span>
+                    <h3>Cooling System</h3>
+                    <p>Cooling fans and heat sinks help remove heat and maintain safe operating temperatures.</p>
+                    <div class="hardware-specs">
+                        <span>Fan Speed</span>
+                        <span>RPM</span>
+                    </div>
+                    <a href="diagrams.html" class="hardware-link">Explore Diagram →</a>
+                </div>
+            </article>
+
+        </div>
+
+
+        <!-- NO RESULTS -->
+        <div class="no-results" id="noResults">
+            <div>⌕</div>
+            <h3>No Components Found</h3>
+            <p>Try searching with another component name.</p>
+        </div>
+
+    </section>
+
+
+    <!-- BOTTOM CTA -->
+    <section class="component-cta">
+        <span class="small-heading">READY TO LEARN MORE?</span>
+        <h2>Know Your Hardware Better.</h2>
+        <p>Explore technical specifications and understand how each component works.</p>
+        <a href="specifications.html" class="primary-btn">
+            Explore Specifications →
+        </a>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">H</span>
+            Hardware<span>Hub</span>
+        </a>
+
+        <p>Learn. Explore. Understand Technology.</p>
+        <p class="copyright">© 2026 HardwareHub. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

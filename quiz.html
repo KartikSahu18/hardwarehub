@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hardware Quiz | HardwareHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">Hardware<span>Hub.</span></div>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="components.html">Components</a>
+        <a href="specifications.html">Specifications</a>
+        <a href="diagrams.html">Diagrams</a>
+        <a href="quiz.html" class="active">Quiz</a>
+    </div>
+</nav>
+
+<header class="quiz-hero">
+    <p class="eyebrow">TEST YOUR KNOWLEDGE</p>
+    <h1>Hardware <span>Knowledge Quiz</span></h1>
+    <p>Challenge yourself and test your computer hardware knowledge.</p>
+</header>
+
+<main class="quiz-container">
+
+    <div class="quiz-card" id="quiz-box">
+
+        <div class="quiz-top">
+            <span id="question-number">Question 1 of 10</span>
+            <span id="score-display">Score: 0</span>
+        </div>
+
+        <div class="progress-bar">
+            <div id="progress"></div>
+        </div>
+
+        <h2 id="question">Question will appear here</h2>
+
+        <div id="options" class="options-list"></div>
+
+        <p id="feedback"></p>
+
+        <button id="next-btn" class="primary-btn" disabled>
+            Next Question →
+        </button>
+
+    </div>
+
+    <div class="quiz-card result-card" id="result-box">
+        <div class="result-icon">🏆</div>
+        <h2>Quiz Completed!</h2>
+        <p>Your Final Score</p>
+        <div id="final-score" class="final-score">0/10</div>
+        <h3 id="result-message">Good Job!</h3>
+        <button onclick="restartQuiz()" class="primary-btn">
+            Restart Quiz ↻
+        </button>
+        <a href="index.html" class="home-link">Back to Home</a>
+    </div>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 HardwareHub. Learn Computer Hardware Easily.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
